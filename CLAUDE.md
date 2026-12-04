@@ -3,6 +3,8 @@
 Freshness-bounded edge telemetry for cloud-hosted IoT digital twins.
 This file records the whole study: base-article reproduction, research gap, proposed method, experiments, results, manuscript structure, repository layout and possible extensions. All numbers come from our own runs, and the raw files are in the GitHub repo.
 
+**GitHub repository used for this study:** https://github.com/awwab-03/digital-twin-adaptive-telemetry (all code, raw results and figures; clone it to reproduce everything below).
+
 ---
 
 ## 1. Team, course, links
